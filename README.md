@@ -56,3 +56,35 @@ Each member adds their own row to this table.
 | Alhamad Solaiman | [@solaimanalhamad20-dev](https://github.com/solaimanalhamad20-dev) | Learning material · Easy level & quiz engine |
 | Youssef Jelassi | [@youcefjlassi](https://github.com/youcefjlassi) | Quiz questions · Intermediate level & progress saving |
 | Feryel Jebali | [@Feryel021](https://github.com/Feryel021) | PowerPoint · Hard level & sorting visualizer |
+
+## Run the app
+
+You need **Java 21** (or newer). Maven downloads JavaFX and JUnit automatically.
+
+**In IntelliJ IDEA**
+1. Open the project folder; IntelliJ loads it as a Maven project.
+2. Open `src/main/java/com/algolearn/Launcher.java` and press the green ▶ next to `main`.
+
+**From a terminal**
+```bash
+mvn javafx:run   # start the app
+mvn test         # run the automatic tests
+```
+
+Your progress (finished lessons, passed levels and best scores) is saved in `~/.algolearn/progress.properties`.
+
+## Project structure
+
+| Package | What it contains | Owner |
+|---|---|---|
+| `com.algolearn` | `App`, `Launcher` and the `Navigator` that switches screens | Toumani |
+| `model` | Levels, lessons and quiz questions | Toumani |
+| `ui` | Home screen, shared components (`Components`, `Icons`) and `styles.css` | Toumani |
+| `algorithms.easy`, `content.EasyLevel` | Easy level: linear search, bubble sort, selection sort | Solaiman |
+| `quiz`, `ui.QuizView`, `ui.ResultView` | Quiz engine, quiz screen and results screen | Solaiman |
+| `algorithms.intermediate`, `content.IntermediateLevel` | Intermediate level: binary search, insertion sort, merge sort | Youssef |
+| `progress`, `ui.LevelView`, `ui.LessonView` | Progress saving, level screen and lesson screen | Youssef |
+| `algorithms.hard`, `content.HardLevel` | Hard level: quick sort, BFS & DFS, Dijkstra | Feryel |
+| `visualizer` | Animated sorting visualizer and graph visualizer | Feryel |
+
+Lesson text comes from [docs/learning-material.md](docs/learning-material.md) and the quiz from [docs/quiz-questions.md](docs/quiz-questions.md).
