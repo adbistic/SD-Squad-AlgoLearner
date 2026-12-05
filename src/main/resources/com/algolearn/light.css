@@ -1,0 +1,47 @@
+/*
+ * AlgoLearn light mode. Loaded on top of styles.css when the student picks
+ * light mode: it only swaps the colour names, so every screen follows.
+ * Code blocks stay dark, like a code editor.
+ */
+
+.root {
+    /* Brand */
+    -bordeaux: #C23A62;
+    -bordeaux-dark: #8E2445;
+    -bordeaux-tint: #F8E4EB;
+    -bordeaux-soft: #F1D3DE;
+    -accent-text: #A92C53;
+
+    /* Surfaces */
+    -bg: #F6F2F3;
+    -card: #FFFFFF;
+    -raised: #F3ECEF;
+    -code-bg: #1E1A1C;
+    -border: #E4D6DB;
+
+    /* Text */
+    -text: #231A1E;
+    -muted: #6E6266;
+    -subtle: #4A3F44;
+    -disabled: #A89BA1;
+    -disabled-bg: #EEE6E9;
+
+    /* Levels */
+    -easy: #2E9E6A;
+    -easy-tint: #DDF3E8;
+    -intermediate: #C07C0C;
+    -intermediate-tint: #FBEFD9;
+    -hard: #6F58D6;
+    -hard-tint: #EAE5FB;
+
+    /* Feedback */
+    -correct: #2E9E6A;
+    -correct-tint: #DDF3E8;
+    -wrong: #D6404A;
+    -wrong-tint: #FBE3E5;
+}
+
+/* A softer shadow suits a light page. */
+.card {
+    -fx-effect: dropshadow(gaussian, rgba(61, 31, 42, 0.10), 16, 0, 0, 4);
+}
